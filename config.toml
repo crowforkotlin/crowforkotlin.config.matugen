@@ -59,3 +59,18 @@ post_hook = 'rsvg-convert -w 30 -h 30 ~/.local/share/fcitx5/themes/mellow-matuge
 input_path = '~/.config/matugen/templates/fcitx5/white/highlight.svg'
 output_path = '~/.local/share/fcitx5/themes/mellow-matugen-white/highlight.svg'
 post_hook = 'rsvg-convert -w 30 -h 30 ~/.local/share/fcitx5/themes/mellow-matugen-white/highlight.svg -o ~/.local/share/fcitx5/themes/mellow-matugen-white/highlight.png'
+
+[templates.ccstatusline_colors]
+input_path = '~/.config/matugen/templates/ccstatusline-colors.json'
+output_path = '~/.cache/ccstatusline-colors.json'
+post_hook = 'bash ~/.config/matugen/apply-ccstatusline.sh'
+
+[templates.claude_skins_colors]
+input_path = '~/.config/matugen/templates/claude-skins-colors.json'
+output_path = '~/.cache/claude-skins-colors.json'
+post_hook = 'bash ~/.config/matugen/apply-claude-skins.sh'
+
+[templates.tmux_colors]
+input_path = '~/.config/matugen/templates/tmux-colors.conf'
+output_path = '~/.cache/matugen-tmux-theme.conf'
+post_hook = 'bash ~/.config/matugen/apply-tmux.sh'
